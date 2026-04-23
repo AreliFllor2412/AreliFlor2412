@@ -1,5 +1,5 @@
 # AreliFlor2412
-# 👩‍💻 Hi, I'm Areli 👋
+# 👩‍💻 Hello, I'm Areli 👋
 
 🚀 Fullstack Developer | Systems Builder | AI Applied
 
